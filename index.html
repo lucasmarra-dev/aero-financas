@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Aero Finanças</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="waves" aria-hidden="true"></canvas>
+<div class="sky" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+<header class="bar top"><h1>Aero Finanças</h1><div class="tb"><button class="glass icon" id="cfg" aria-label="Ajustes"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/></svg></button><button class="glass icon" id="theme" aria-label="Alternar tema claro ou escuro"></button></div></header>
+<main id="view"></main>
+<button class="fab" id="add" aria-label="Novo lançamento"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+<nav class="bar tabs" id="tabs"><i class="ind"></i>
+<button data-v="home" class="on"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11l8-7 8 7v8a1 1 0 0 1-1 1h-4v-6h-6v6H5a1 1 0 0 1-1-1z"/></svg>Início</button>
+<button data-v="tx"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"/></svg>Lançamentos</button>
+<button data-v="acc"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7a2 2 0 0 1 2-2h12v4M4 7v10a2 2 0 0 0 2 2h14V9H6a2 2 0 0 1-2-2zM16 14h.01"/></svg>Contas</button>
+</nav>
+<div class="sheet-bg" id="sheet" hidden><div class="sheet" id="sheetBody"></div></div>
+<div class="toast" id="toast" role="status"></div>
+<audio id="bgm" src="som.mp3" loop preload="auto"></audio>
+<div id="intro" class="ps"><div class="neb"></div><div class="cubes"><i style="--s:54px;--x:8%;--y:14%;--dx:-40px;--dy:-30px;animation-delay:0s"></i><i style="--s:38px;--x:78%;--y:10%;--dx:50px;--dy:-20px;animation-delay:0.3s"></i><i style="--s:64px;--x:70%;--y:62%;--dx:60px;--dy:50px;animation-delay:0.1s"></i><i style="--s:30px;--x:20%;--y:70%;--dx:-50px;--dy:40px;animation-delay:0.5s"></i><i style="--s:44px;--x:45%;--y:8%;--dx:10px;--dy:-60px;animation-delay:0.2s"></i><i style="--s:26px;--x:88%;--y:40%;--dx:70px;--dy:0px;animation-delay:0.6s"></i><i style="--s:50px;--x:6%;--y:45%;--dx:-60px;--dy:10px;animation-delay:0.4s"></i><i style="--s:34px;--x:52%;--y:80%;--dx:0px;--dy:70px;animation-delay:0.7s"></i></div><div class="ln"></div><p class="t1">Seu dinheiro em águas calmas</p><div class="logo"><div class="orb"></div><h2>Aero Finanças</h2></div></div>
+<script src="script.js"></script>
+</body>
+</html>
